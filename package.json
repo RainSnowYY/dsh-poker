@@ -1,5 +1,5 @@
 {
-  "name": "dsh-poker",
+  "name": "dsh-desktop-poker",
   "version": "0.2.1",
   "description": "点点牌：DSH 对话框右边一个小牌堆，点一下就在窗口里发一张牌，速度和角度随机。纯玩具，不联网、不存东西。",
   "type": "module",
