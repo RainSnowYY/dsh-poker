@@ -1,0 +1,50 @@
+{
+  "name": "dsh-poker",
+  "version": "0.2.1",
+  "description": "点点牌：DSH 对话框右边一个小牌堆，点一下就在窗口里发一张牌，速度和角度随机。纯玩具，不联网、不存东西。",
+  "type": "module",
+  "main": "index.js",
+  "icon": "assets/icon.png",
+  "license": "MIT",
+  "author": "RainSnowYY",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "toy",
+    "poker",
+    "card"
+  ],
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "assets/icon.png"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.2-rc.1": "compatible"
+      }
+    }
+  },
+  "scripts": {
+    "test": "node test/client.smoke.mjs"
+  }
+}
